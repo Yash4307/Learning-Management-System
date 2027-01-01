@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="title">
+  <title id="title">Open book</title>
+  <circle cx="60" cy="60" r="60" fill="#fff"/>
+  <path d="M14 41 Q34 37 60 51 Q86 37 106 41 L106 91 Q83 88 63 98 H57 Q37 88 14 91Z" fill="#034568"/>
+  <path d="M19 37 Q40 35 60 48 Q80 35 101 37 V84 Q80 83 60 94 Q40 83 19 84Z" fill="#20b9d7"/>
+  <path d="M60 45 Q44 31 25 31 V78 Q44 78 60 91 Q76 78 95 78 V31 Q76 31 60 45Z" fill="#fff" stroke="#034568" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M60 45 Q76 31 95 31 V78 Q76 78 60 91Z" fill="#dcf8ff" stroke="#034568" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M34 46 Q43 47 51 53 M34 56 Q43 57 51 63 M34 66 Q43 67 48 71 M69 63 Q77 57 86 56 M69 73 Q77 67 86 66" stroke="#0584a7" stroke-width="3.3" stroke-linecap="round" fill="none"/>
+  <path d="M74 36 Q80 33 85 32 V53 L79.5 50 L74 56Z" fill="#f4a62c"/>
+  <path d="M60 15 Q61 25 70 26 Q61 27 60 37 Q59 27 50 26 Q59 25 60 15Z" fill="#079fbe"/>
+</svg>

@@ -1,0 +1,11 @@
+/private/config.php
+*.log
+.env*
+*.zip
+*.bak
+*.csv
+*.pdf
+*.sql
+!schema.sql
+__pycache__/
+.vscode/
